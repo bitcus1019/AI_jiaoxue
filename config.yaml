@@ -1,0 +1,23 @@
+volcengine:
+  base_url: "https://ark.cn-beijing.volces.com/api/v3"
+  api_key: "a7c9e16e-a866-478a-bda9-b28dc4ccfaa5"
+  model: "ep-20260410204900-bmg87"
+  embedding_model: "ep-20260410205149-5dmqg"
+  timeout: 60
+
+embedding:
+  provider: "local_hash"  # options: local_hash | volcengine
+
+paths:
+  corpus_dir: "Corpus"
+  chroma_dir: "data/chroma"
+
+rag:
+  chunk_size: 700
+  chunk_overlap: 100
+  top_k: 4
+
+server:
+  host: "127.0.0.1"
+  api_port: 8000
+  ui_port: 7860

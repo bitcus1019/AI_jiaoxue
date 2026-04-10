@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+gradio
+chromadb
+requests
+PyYAML
